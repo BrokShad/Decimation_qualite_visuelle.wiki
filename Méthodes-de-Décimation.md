@@ -1,0 +1,4 @@
+La décimation de maillage peut s'éffectuer en ce basant sur differents caractère d'un maillage, que ce soit la valeur des angles dièdres, les courbures du maillage considéré ou voir même des décimation ne se basant sur aucune caractétistiques du maillage mais en, choisissant des edges de facon aléatoire. Dans notre cas nous voulons garder au maximum certaines caractéristiques de notre maillage original, ces caractéristiques sont celles qui définissent le plus la qualité visuelle de notre maillage. 
+
+## Décimation par erreur quadrique :  
+La décimation par mesure de l'erreur quadrique ce base sur l'énérgie d'éffondrement d'arete, autrement dit, une valeur qui caractérise la fidélité du maillage privé de l'arete considérée au maillage d'origine. 
