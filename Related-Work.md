@@ -20,5 +20,6 @@ https://github.com/ataber/mesh-simplify
 https://github.com/sp4cerat/Fast-Quadric-Mesh-Simplification  
 
 Decimation de mesh basée sur la saillance et la courbure moyenne :  
-https://github.com/climberpi/Mesh-Saliency  
+https://github.com/climberpi/Mesh-Saliency   
+http://www.cs.umd.edu/gvil/projects/mesh_saliency.shtml
 
